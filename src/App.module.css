@@ -1,0 +1,217 @@
+.page {
+  min-height: 100vh;
+  background: #f6f7fb;
+  color: #0f172a;
+  padding: 20px 12px;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.header {
+  margin-bottom: 12px;
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #475569;
+  font-size: 13px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 2px 10px rgba(2, 6, 23, 0.05);
+  margin-top: 12px;
+}
+
+/* TOP SECTION LAYOUT */
+.topGrid {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+  align-items: start;
+}
+
+.label {
+  display: block;
+  font-weight: 700;
+}
+
+.file {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.hint {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.statsBox {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+
+.stat {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px 12px;
+  min-width: 86px;
+  text-align: center;
+}
+
+.statNumber {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.statLabel {
+  font-size: 12px;
+  color: #64748b;
+}
+
+/* Buttons */
+.secondaryBtn {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.primaryLink {
+  display: inline-block;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  border: 1px solid #0f172a;
+  background: #0f172a;
+  color: #fff;
+  font-weight: 700;
+  margin-right: 10px;
+}
+
+.primaryDone {
+  background: #16a34a;
+  border-color: #16a34a;
+}
+
+.ghostBtn {
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: transparent;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.badgeDone,
+.badgePending {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 12px;
+  border: 1px solid;
+}
+
+.badgeDone {
+  background: #dcfce7;
+  color: #166534;
+  border-color: #bbf7d0;
+}
+
+.badgePending {
+  background: #f1f5f9;
+  color: #334155;
+  border-color: #e2e8f0;
+}
+
+.error {
+  margin-top: 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+/* TABLE */
+.tableWrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 560px; /* prevents ugly squish on mobile */
+}
+
+.th {
+  text-align: left;
+  padding: 12px 10px;
+  font-size: 13px;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.tr {
+  border-top: 1px solid #eef2f7;
+}
+
+.td {
+  padding: 12px 10px;
+  vertical-align: middle;
+}
+
+.footerNote {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #64748b;
+}
+
+/* MOBILE */
+@media (max-width: 640px) {
+  .topGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statsBox {
+    justify-content: flex-start;
+  }
+
+  /* Make Reset Status visible and full-width */
+  .secondaryBtn {
+    width: 100%;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+}
